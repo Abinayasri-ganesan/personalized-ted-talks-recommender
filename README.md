@@ -50,8 +50,7 @@ python eda/eda.py
 
 The preprocessing pipeline prints input row counts, matched and unmatched transcript counts, duplicate URL counts, and final processed row counts. The EDA summary includes dataset sizes and key quality checks.
 
-## Notes and limitations
-- This is Milestone 1 only; it does not implement feature vectorization or a recommendation engine.
+## Limitations
 - Transcript matching is performed using normalized URLs. Some talks may have no matching transcript; these are retained with empty transcript text and are reported.
 - The EDA charts are descriptive, not evidence of recommendation quality.
 - Before using or redistributing TED transcripts, check the dataset source, license, and TED's current terms and usage policy.
