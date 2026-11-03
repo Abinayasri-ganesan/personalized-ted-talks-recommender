@@ -1,0 +1,12 @@
+{
+  "evaluation": "20% held-out talks; related_talks titles matched against training talks as a proxy ground truth",
+  "random_state": 42,
+  "train_rows": 2040,
+  "test_rows": 510,
+  "k": 10,
+  "test_talks_with_matching_related_talks": 508,
+  "precision_at_10": 0.20137795275590553,
+  "recall_at_10": 0.433005249343832,
+  "ndcg_at_10": 0.6776645127052279,
+  "limitations": "related_talks is editorial/metadata-based, not user interaction data; metrics are a proxy and not evidence of personalized user preference."
+}
