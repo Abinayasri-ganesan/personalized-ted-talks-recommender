@@ -1,0 +1,37 @@
+{
+  "module": "3 - Feature Engineering and Vectorization",
+  "documents": 2550,
+  "text_features": 10000,
+  "nonzero_tfidf_values": 1157687,
+  "similarity_shape": [
+    2550,
+    2550
+  ],
+  "similarity_storage": "SciPy sparse CSR (.npz)",
+  "interpretability_outputs": [
+    "reports/top_tfidf_terms.csv",
+    "reports/top_tfidf_terms.png",
+    "reports/content_similarity_sample.png"
+  ],
+  "tfidf_parameters": {
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "stop_words": "english",
+    "sublinear_tf": true,
+    "norm": "l2",
+    "dtype": "float32"
+  },
+  "tags_vectorizer": {
+    "max_features": 3000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1
+  },
+  "collaborative_filtering": "No real user-item history in source dataset; separate Module 4 script demonstrates the workflow with clearly labelled synthetic events."
+}

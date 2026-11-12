@@ -1,0 +1,14 @@
+{
+  "dataset": "synthetic demonstration interactions",
+  "users": 80,
+  "events": 998,
+  "unique_talks": 836,
+  "event_types": {
+    "view": 572,
+    "like": 266,
+    "save": 112,
+    "dislike": 48
+  },
+  "real_user_data": false,
+  "purpose": "Reproducible demonstration/bootstrap only; not valid evidence of real-world preference or evaluation."
+}

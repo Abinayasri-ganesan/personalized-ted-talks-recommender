@@ -1,0 +1,20 @@
+{
+  "module": "5 Evaluation Metrics",
+  "split": "Per-user positive interaction holdout. 80/20 split for users with at least 3 positive talks; two-interaction users use a 1/1 split; single-interaction users are not evaluated.",
+  "k": 10,
+  "users_evaluated": 80,
+  "events_source": [
+    "synthetic_demo"
+  ],
+  "synthetic_demo_events_used": 998,
+  "real_events_used": 0,
+  "warning": "Synthetic demo interactions are not real-user validation. These metrics demonstrate the evaluation pipeline. Real-user validation requires actual user interaction data.",
+  "metrics_definition": {
+    "Precision@10": "Relevant recommendations in top 10 divided by 10.",
+    "Recall@10": "Relevant recommendations in top 10 divided by all held-out relevant talks.",
+    "NDCG@10": "Rank-discounted relevance divided by ideal rank-discounted relevance.",
+    "MAP@10": "Average precision at relevant ranks, normalized by min(relevant count, 10)."
+  },
+  "highest_average_metric_model": "Hybrid (50/50)",
+  "model_selection_note": "Review all four metrics and interpretability. Do not claim real-user personalization validation from synthetic interactions."
+}

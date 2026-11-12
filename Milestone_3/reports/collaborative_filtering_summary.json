@@ -1,0 +1,22 @@
+{
+  "model": "Implicit-feedback item-item collaborative filtering",
+  "users": 80,
+  "talks": 2550,
+  "aggregated_user_talk_pairs": 998,
+  "raw_events": 998,
+  "synthetic_demo_events": 998,
+  "real_user_events": 0,
+  "matrix_shape": [
+    80,
+    2550
+  ],
+  "matrix_format": "SciPy CSR sparse matrix (.npz)",
+  "event_weights": {
+    "view": 1.0,
+    "like": 3.0,
+    "save": 2.5,
+    "dislike": -2.0
+  },
+  "demo_data_included": true,
+  "important_note": "Synthetic demo interactions are not real-user validation. Real application events are stored separately and included when available."
+}

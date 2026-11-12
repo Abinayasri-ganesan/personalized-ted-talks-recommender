@@ -1,0 +1,22 @@
+{
+  "ted_main_rows": 2550,
+  "ted_main_columns": 17,
+  "ted_main_exact_duplicate_rows": 0,
+  "transcripts_rows": 2467,
+  "transcripts_columns": 2,
+  "transcripts_exact_duplicate_rows": 3,
+  "processed_dataset_available": true,
+  "processed_rows": 2550,
+  "processed_columns": 21,
+  "processed_exact_duplicate_rows": 0,
+  "processed_missing_or_empty_name": 0,
+  "processed_missing_or_empty_speaker_occupation": 6,
+  "processed_missing_or_empty_description": 0,
+  "processed_missing_or_empty_tags": 0,
+  "processed_missing_or_empty_transcript": 86,
+  "processed_missing_or_empty_combined_features": 0,
+  "duration_minutes_mean": 13.78,
+  "duration_minutes_median": 14.13,
+  "duration_minutes_min": 2.25,
+  "duration_minutes_max": 87.6
+}

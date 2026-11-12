@@ -1,0 +1,241 @@
+user_id,model,precision_at_10,recall_at_10,ndcg_at_10,map_at_10,test_relevant_count
+demo_user_001,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_001,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_001,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_002,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_002,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_002,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_003,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_003,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_003,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_004,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_004,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_004,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_005,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_005,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_005,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_006,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_006,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_006,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_007,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_007,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_007,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_008,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_008,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_008,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_009,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_009,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_009,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_010,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_010,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_010,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_011,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_011,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_011,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_012,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_012,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_012,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_013,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_013,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_013,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_014,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_014,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_014,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_015,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_015,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_015,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_016,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_016,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_016,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_017,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_017,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_017,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_018,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_018,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_018,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_019,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_019,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_019,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_020,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_020,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_020,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_021,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_021,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_021,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_022,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_022,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_022,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_023,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_023,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_023,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_024,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_024,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_024,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_025,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_025,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_025,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_026,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_026,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_026,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_027,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_027,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_027,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_028,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_028,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_028,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_029,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_029,Collaborative,0.1,0.3333333333333333,0.46927872602275644,0.3333333333333333,3
+demo_user_029,Hybrid (50/50),0.1,0.3333333333333333,0.46927872602275644,0.3333333333333333,3
+demo_user_030,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_030,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_030,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_031,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_031,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_031,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_032,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_032,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_032,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_033,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_033,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_033,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_034,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_034,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_034,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_035,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_035,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_035,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_036,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_036,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_036,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_037,Content-based,0.0,0.0,0.0,0.0,4
+demo_user_037,Collaborative,0.0,0.0,0.0,0.0,4
+demo_user_037,Hybrid (50/50),0.0,0.0,0.0,0.0,4
+demo_user_038,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_038,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_038,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_039,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_039,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_039,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_040,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_040,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_040,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_041,Content-based,0.0,0.0,0.0,0.0,1
+demo_user_041,Collaborative,0.0,0.0,0.0,0.0,1
+demo_user_041,Hybrid (50/50),0.0,0.0,0.0,0.0,1
+demo_user_042,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_042,Collaborative,0.1,0.3333333333333333,0.18154179253735267,0.06666666666666667,3
+demo_user_042,Hybrid (50/50),0.1,0.3333333333333333,0.1480409554829326,0.041666666666666664,3
+demo_user_043,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_043,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_043,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_044,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_044,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_044,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_045,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_045,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_045,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_046,Content-based,0.0,0.0,0.0,0.0,1
+demo_user_046,Collaborative,0.0,0.0,0.0,0.0,1
+demo_user_046,Hybrid (50/50),0.0,0.0,0.0,0.0,1
+demo_user_047,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_047,Collaborative,0.1,0.3333333333333333,0.15642624200758548,0.047619047619047616,3
+demo_user_047,Hybrid (50/50),0.1,0.3333333333333333,0.46927872602275644,0.3333333333333333,3
+demo_user_048,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_048,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_048,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_049,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_049,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_049,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_050,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_050,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_050,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_051,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_051,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_051,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_052,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_052,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_052,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_053,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_053,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_053,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_054,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_054,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_054,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_055,Content-based,0.0,0.0,0.0,0.0,1
+demo_user_055,Collaborative,0.0,0.0,0.0,0.0,1
+demo_user_055,Hybrid (50/50),0.0,0.0,0.0,0.0,1
+demo_user_056,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_056,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_056,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_057,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_057,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_057,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_058,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_058,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_058,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_059,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_059,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_059,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_060,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_060,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_060,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_061,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_061,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_061,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_062,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_062,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_062,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_063,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_063,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_063,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_064,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_064,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_064,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_065,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_065,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_065,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_066,Content-based,0.0,0.0,0.0,0.0,1
+demo_user_066,Collaborative,0.0,0.0,0.0,0.0,1
+demo_user_066,Hybrid (50/50),0.0,0.0,0.0,0.0,1
+demo_user_067,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_067,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_067,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_068,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_068,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_068,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_069,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_069,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_069,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_070,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_070,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_070,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_071,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_071,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_071,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_072,Content-based,0.0,0.0,0.0,0.0,1
+demo_user_072,Collaborative,0.0,0.0,0.0,0.0,1
+demo_user_072,Hybrid (50/50),0.0,0.0,0.0,0.0,1
+demo_user_073,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_073,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_073,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_074,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_074,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_074,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_075,Content-based,0.0,0.0,0.0,0.0,1
+demo_user_075,Collaborative,0.0,0.0,0.0,0.0,1
+demo_user_075,Hybrid (50/50),0.0,0.0,0.0,0.0,1
+demo_user_076,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_076,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_076,Hybrid (50/50),0.0,0.0,0.0,0.0,3
+demo_user_077,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_077,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_077,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_078,Content-based,0.0,0.0,0.0,0.0,4
+demo_user_078,Collaborative,0.0,0.0,0.0,0.0,4
+demo_user_078,Hybrid (50/50),0.0,0.0,0.0,0.0,4
+demo_user_079,Content-based,0.0,0.0,0.0,0.0,2
+demo_user_079,Collaborative,0.0,0.0,0.0,0.0,2
+demo_user_079,Hybrid (50/50),0.0,0.0,0.0,0.0,2
+demo_user_080,Content-based,0.0,0.0,0.0,0.0,3
+demo_user_080,Collaborative,0.0,0.0,0.0,0.0,3
+demo_user_080,Hybrid (50/50),0.0,0.0,0.0,0.0,3
