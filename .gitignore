@@ -219,3 +219,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 __pycache__/
+
+# Local application databases
+*.db
+*.sqlite
+*.sqlite3
