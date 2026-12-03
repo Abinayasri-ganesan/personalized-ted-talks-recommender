@@ -6,9 +6,7 @@ import time
 import shutil
 from pathlib import Path
 from datetime import datetime
-catalog = Path(
-    r"C:\Users\acer\OneDrive\Desktop\Microsoft Copilot Chat Files\ted_talks_milestone_3_completed\ted_talks_recommender_package\models\recommendation_catalog.csv"
-)
+catalog = Path(__file__).resolve().parent / "models" / "recommendation_catalog.csv"
 backup = catalog.with_name(
     f"recommendation_catalog_before_retry_{datetime.now():%Y%m%d_%H%M%S}.csv"
 )
@@ -55,3 +53,4 @@ print("New thumbnails recovered:", recovered)
 print("Still missing:", remaining)
 print("Catalog:", catalog)
 print("Backup:", backup)
+
